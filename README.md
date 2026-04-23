@@ -1,1 +1,2 @@
 [![Vue.js Senior Certificate](https://img.shields.io/badge/Official_Vue.js_Certified-Senior-10B981?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=065F46)](https://certificates.dev/vuejs/certificates/9cf77612-5627-44c2-b761-0e186357b001)
+[![JavaScript Mid-Level Certificate](https://img.shields.io/badge/JavaScript_Certified-Mid--Level-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4A3800)](https://certificates.dev/javascript/certificates/9d3ddf74-7c35-41fe-bd70-43414cda61e6)
